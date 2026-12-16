@@ -9,11 +9,11 @@ visibility:
   start: "2024-09-01T00:00:00-07:00"
 
 modules:
-- import:
-    dojo: computing-101
-    module: assembly-crash-course
-  visibility:
-    start: "2024-09-01T00:00:00-07:00"
+# - import:
+#     dojo: computing-101
+#     module: assembly-crash-course
+#   visibility:
+#     start: "2024-09-01T00:00:00-07:00"
     
 - id: reverse-engineering
   name: Reverse Engineering
