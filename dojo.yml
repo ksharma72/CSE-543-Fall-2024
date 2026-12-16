@@ -309,64 +309,64 @@ modules:
     start: "2024-09-01T00:00:00-07:00"
 
 
-- import:
-    dojo: intro-to-cybersecurity
-    module: web-security
-  visibility:
-    start: "2024-09-01T00:00:00-07:00"
-  challenges:
-    - import:
-        challenge: level-1
-    - import:
-        challenge: level-2
-    - import:
-        challenge: level-3
-    - import:
-        challenge: level-4
-    - import:
-        challenge: level-5
-    - import:
-        challenge: level-6
-    - import:
-        challenge: level-7
-    - import:
-        challenge: level-8
-    - import:
-        challenge: level-9
-    - import:
-        challenge: level-10
-    - import:
-        challenge: level-11
-    - import:
-        challenge: level-12
-    - import:
-        challenge: level-13
-    - import:
-        challenge: level-14
-  resources:
-  - name: "Web Security: Introduction"
-    type: lecture
-    video: AKTYVWCi6ss
-    playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
-    slides: 1ATO_U0aUlk2LRhlnIwdqTkDfu-lWRb5xoLDv0NQLPs8
-  - name: "Web Security: Structured Query Language"
-    type: lecture
-    video: 433mRGcpHeA
-    playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
-    slides: 1KpvjoFnlC9HcUJbkg-_VASf2JETMwEZjpzO0uGSoCo4
-  - name: "Web Security: Injection"
-    type: lecture
-    video: sdStLx3_Q0M
-    playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
-    slides: 1rP8IIc_6B8Z7KpqBGxkneIzAjURRQ-YlkJV-_4dF-SM
-  - name: "Web Security: Same-Origin Policy"
-    type: lecture
-    video: b1NOCHm4t_s
-    playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
-    slides: 1KkiR8B_9xQilW_yq6W9FZ6xBN78V0S1aH1XvQfufYIk
-  - name: "Tooling Documentation"
-    type: markdown
-    content: |
-      - [python -m http.server](https://docs.python.org/library/http.server.html)
-      - [JavaScript Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+# - import:
+#     dojo: intro-to-cybersecurity
+#     module: web-security
+#   visibility:
+#     start: "2024-09-01T00:00:00-07:00"
+#   challenges:
+#     - import:
+#         challenge: level-1
+#     - import:
+#         challenge: level-2
+#     - import:
+#         challenge: level-3
+#     - import:
+#         challenge: level-4
+#     - import:
+#         challenge: level-5
+#     - import:
+#         challenge: level-6
+#     - import:
+#         challenge: level-7
+#     - import:
+#         challenge: level-8
+#     - import:
+#         challenge: level-9
+#     - import:
+#         challenge: level-10
+#     - import:
+#         challenge: level-11
+#     - import:
+#         challenge: level-12
+#     - import:
+#         challenge: level-13
+#     - import:
+#         challenge: level-14
+#   resources:
+#   - name: "Web Security: Introduction"
+#     type: lecture
+#     video: AKTYVWCi6ss
+#     playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
+#     slides: 1ATO_U0aUlk2LRhlnIwdqTkDfu-lWRb5xoLDv0NQLPs8
+#   - name: "Web Security: Structured Query Language"
+#     type: lecture
+#     video: 433mRGcpHeA
+#     playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
+#     slides: 1KpvjoFnlC9HcUJbkg-_VASf2JETMwEZjpzO0uGSoCo4
+#   - name: "Web Security: Injection"
+#     type: lecture
+#     video: sdStLx3_Q0M
+#     playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
+#     slides: 1rP8IIc_6B8Z7KpqBGxkneIzAjURRQ-YlkJV-_4dF-SM
+#   - name: "Web Security: Same-Origin Policy"
+#     type: lecture
+#     video: b1NOCHm4t_s
+#     playlist: PL-ymxv0nOtqrvXLSALV5SQ5v3oyKY4DWg
+#     slides: 1KkiR8B_9xQilW_yq6W9FZ6xBN78V0S1aH1XvQfufYIk
+#   - name: "Tooling Documentation"
+#     type: markdown
+#     content: |
+#       - [python -m http.server](https://docs.python.org/library/http.server.html)
+#       - [JavaScript Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 
