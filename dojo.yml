@@ -29,156 +29,156 @@ modules:
   visibility:
     start: "2024-09-01T00:00:00-07:00"
   challenges:
-  - name: "Debugging Refresher: level1"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-1
-  - name: "Debugging Refresher: level2"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-2
-  - name: "Debugging Refresher: level3"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-3
-  - name: "Debugging Refresher: level4"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-4
-  - name: "Debugging Refresher: level5"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-5
-  - name: "Debugging Refresher: level6"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-6
-  - name: "Debugging Refresher: level7"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-7
-  - name: "Debugging Refresher: level8"
-    import:
-      dojo: computing-101
-      module: debugging-refresher
-      challenge: level-8
-  - name: "Reverse Engineering: level1.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-1-0
-  - name: "Reverse Engineering: level1.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-1-1
-  - name: "Reverse Engineering: level2.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-2-0
-  - name: "Reverse Engineering: level2.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-2-1
-  - name: "Reverse Engineering: level3.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-3-0
-  - name: "Reverse Engineering: level3.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-3-1
-  - name: "Reverse Engineering: level4.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-4-0
-  - name: "Reverse Engineering: level4.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-4-1
-  - name: "Reverse Engineering: level5.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-5-0
-  - name: "Reverse Engineering: level5.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-5-1
-  - name: "Reverse Engineering: level6.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-6-0
-  - name: "Reverse Engineering: level6.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-6-1
-  - name: "Reverse Engineering: level7.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-7-0
-  - name: "Reverse Engineering: level7.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-7-1
-  - name: "Reverse Engineering: level8.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-8-0
-  - name: "Reverse Engineering: level8.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-8-1
-  - name: "Reverse Engineering: level9.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-9-0
-  - name: "Reverse Engineering: level9.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-9-1
-  - name: "Reverse Engineering: level10.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-10-0
-  - name: "Reverse Engineering: level10.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-10-1
-  - name: "Reverse Engineering: level11.0"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-11-0
-  - name: "Reverse Engineering: level11.1"
-    import:
-      dojo: program-security
-      module: reverse-engineering
-      challenge: level-11-1
+  # - name: "Debugging Refresher: level1"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-1
+  # - name: "Debugging Refresher: level2"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-2
+  # - name: "Debugging Refresher: level3"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-3
+  # - name: "Debugging Refresher: level4"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-4
+  # - name: "Debugging Refresher: level5"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-5
+  # - name: "Debugging Refresher: level6"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-6
+  # - name: "Debugging Refresher: level7"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-7
+  # - name: "Debugging Refresher: level8"
+  #   import:
+  #     dojo: computing-101
+  #     module: debugging-refresher
+  #     challenge: level-8
+  # - name: "Reverse Engineering: level1.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-1-0
+  # - name: "Reverse Engineering: level1.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-1-1
+  # - name: "Reverse Engineering: level2.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-2-0
+  # - name: "Reverse Engineering: level2.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-2-1
+  # - name: "Reverse Engineering: level3.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-3-0
+  # - name: "Reverse Engineering: level3.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-3-1
+  # - name: "Reverse Engineering: level4.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-4-0
+  # - name: "Reverse Engineering: level4.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-4-1
+  # - name: "Reverse Engineering: level5.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-5-0
+  # - name: "Reverse Engineering: level5.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-5-1
+  # - name: "Reverse Engineering: level6.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-6-0
+  # - name: "Reverse Engineering: level6.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-6-1
+  # - name: "Reverse Engineering: level7.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-7-0
+  # - name: "Reverse Engineering: level7.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-7-1
+  # - name: "Reverse Engineering: level8.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-8-0
+  # - name: "Reverse Engineering: level8.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-8-1
+  # - name: "Reverse Engineering: level9.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-9-0
+  # - name: "Reverse Engineering: level9.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-9-1
+  # - name: "Reverse Engineering: level10.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-10-0
+  # - name: "Reverse Engineering: level10.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-10-1
+  # - name: "Reverse Engineering: level11.0"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-11-0
+  # - name: "Reverse Engineering: level11.1"
+  #   import:
+  #     dojo: program-security
+  #     module: reverse-engineering
+  #     challenge: level-11-1
   resources:
     - name: "Reverse Engineering: Introduction"
       type: lecture
